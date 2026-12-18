@@ -1,0 +1,598 @@
+{
+  "items": [
+    {
+      "title": "Smart Reports MCP is now available in beta",
+      "link": "https://claude.com/changelog/smart-reports-mcp",
+      "date": "2026-12-17T20:15:54.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/smart-reports-mcp",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "link": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta",
+      "date": "2026-12-17T19:26:16.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Connect multiple Google accounts",
+      "link": "https://claude.com/changelog/connect-multiple-google-accounts",
+      "date": "2026-12-17T19:20:28.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/connect-multiple-google-accounts",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Dictate with quick write",
+      "link": "https://claude.com/changelog/dictate-with-quick-write",
+      "date": "2026-12-17T14:45:45.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/dictate-with-quick-write",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Sign in to plugins with your Claude account",
+      "link": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+      "date": "2026-12-16T18:28:20.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Claude for PowerPoint now builds slides in parallel",
+      "link": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+      "date": "2026-12-16T17:53:48.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "MCP tunnels are now generally available on Claude Enterprise",
+      "link": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+      "date": "2026-12-16T17:38:33.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "You can now send and save files with managed MCP servers",
+      "link": "https://claude.com/changelog/desktop-3p-mcp-file-transfers",
+      "date": "2026-12-16T15:21:43.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/desktop-3p-mcp-file-transfers",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Claude for Word now lists its redlines in one place",
+      "link": "https://claude.com/changelog/claude-for-word-redlining",
+      "date": "2026-12-16T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-for-word-redlining",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "OpenTelemetry for the Claude Platform is generally available",
+      "link": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
+      "date": "2026-12-16T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Rust SDK for the Claude API is now available",
+      "link": "https://claude.com/changelog/rust-sdk-for-claude-api",
+      "date": "2026-12-16T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/rust-sdk-for-claude-api",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Security center now covers Claude for Microsoft 365",
+      "link": "https://claude.com/changelog/security-center-covers-microsoft-365",
+      "date": "2026-12-16T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/security-center-covers-microsoft-365",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Claude Docs links can now open without an account",
+      "link": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
+      "date": "2026-12-16T02:11:04.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Claude profiles now available on Max plans",
+      "link": "https://claude.com/changelog/claude-profiles-on-max-plans",
+      "date": "2026-12-15T21:50:01.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-profiles-on-max-plans",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "/buddy is back",
+      "link": "https://claude.com/changelog/buddy-is-now-available-in-claude-code",
+      "date": "2026-12-15T21:04:35.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/buddy-is-now-available-in-claude-code",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Voice conversations in Claude Code",
+      "link": "https://claude.com/changelog/voice-conversations-in-claude-code",
+      "date": "2026-12-15T20:40:19.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/voice-conversations-in-claude-code",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Design and Slides are now generally available in Claude Desktop on 3P",
+      "link": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available",
+      "date": "2026-12-15T19:31:55.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Memory controls for Claude Desktop on third-party (3P)",
+      "link": "https://claude.com/changelog/desktop-turn-off-memory",
+      "date": "2026-12-15T18:20:08.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/desktop-turn-off-memory",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Salesforce in Claude is now generally available",
+      "link": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
+      "date": "2026-12-15T17:42:24.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "SSH sessions in Claude Desktop are now generally available",
+      "link": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available",
+      "date": "2026-12-15T17:23:29.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "MCP events are now in beta in Claude Code",
+      "link": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+      "date": "2026-12-15T17:17:31.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Claude Design is now built into Claude",
+      "link": "https://claude.com/changelog/claude-design-built-into-claude",
+      "date": "2026-12-15T03:10:08.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-design-built-into-claude",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Home is now available in Organization settings",
+      "link": "https://claude.com/changelog/home-in-organization-settings",
+      "date": "2026-12-14T21:37:25.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/home-in-organization-settings",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Plugins API is now generally available",
+      "link": "https://claude.com/changelog/plugins-api-is-generally-available",
+      "date": "2026-12-14T20:16:09.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/plugins-api-is-generally-available",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Tags on chats and sessions are now in beta",
+      "link": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
+      "date": "2026-12-14T19:43:27.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Mobile restrictions cover browsers, notifications, and calls",
+      "link": "https://claude.com/changelog/mobile-restrictions-cover-browsers",
+      "date": "2026-12-14T19:38:16.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/mobile-restrictions-cover-browsers",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Move chats into projects",
+      "link": "https://claude.com/changelog/move-chats-into-projects",
+      "date": "2026-12-14T19:30:50.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/move-chats-into-projects",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "SharePoint lists and OneNote now in Claude Desktop on third-party (3P)",
+      "link": "https://claude.com/changelog/desktop-sharepoint-onenote",
+      "date": "2026-12-14T19:20:01.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/desktop-sharepoint-onenote",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Claude Desktop adds new AWS and Google Cloud providers",
+      "link": "https://claude.com/changelog/desktop-two-new-inference-providers",
+      "date": "2026-12-14T19:05:45.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/desktop-two-new-inference-providers",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "MCP Tasks is now available in beta on Claude Managed Agents",
+      "link": "https://claude.com/changelog/mcp-tasks-on-claude-managed-agents",
+      "date": "2026-12-14T18:55:19.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/mcp-tasks-on-claude-managed-agents",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+      "link": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+      "date": "2026-12-14T16:30:02.000Z",
+      "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
+      "id": "d4661d793c1d115fbbeb9499b153ebad869686cc",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Model router now available in beta",
+      "link": "https://claude.com/changelog/auto-model-router-beta",
+      "date": "2026-12-14T16:19:29.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/auto-model-router-beta",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Ask Claude for a Home Screen widget",
+      "link": "https://claude.com/changelog/home-screen-widgets-from-claude",
+      "date": "2026-12-14T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/home-screen-widgets-from-claude",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Ask about your VS Code terminal",
+      "link": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+      "date": "2026-12-14T02:59:29.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Also shipped this week: December 7–11",
+      "link": "https://claude.com/changelog/also-shipped-december-7-2026",
+      "date": "2026-12-13T21:43:47.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/also-shipped-december-7-2026",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Claude status page uptime now measured by successful requests",
+      "link": "https://claude.com/changelog/status-page-uptime-from-requests",
+      "date": "2026-12-11T16:26:48.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/status-page-uptime-from-requests",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Dispatch in Claude Cowork is now retired",
+      "link": "https://claude.com/changelog/dispatch-is-now-retired",
+      "date": "2026-12-11T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/dispatch-is-now-retired",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Request full Microsoft 365 files",
+      "link": "https://claude.com/changelog/request-full-microsoft-365-files",
+      "date": "2026-12-11T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/request-full-microsoft-365-files",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "link": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude",
+      "date": "2026-12-11T03:18:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Computer use in Claude Code is now in beta on Team and Enterprise",
+      "link": "https://claude.com/changelog/computer-use-in-claude-code-team-enterprise",
+      "date": "2026-12-10T21:21:11.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/computer-use-in-claude-code-team-enterprise",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Admin API for project tags is now available",
+      "link": "https://claude.com/changelog/project-tags-admin-api-beta",
+      "date": "2026-12-10T21:21:03.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/project-tags-admin-api-beta",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Enterprise organizations can now delete Claude Tag sessions",
+      "link": "https://claude.com/changelog/delete-claude-tag-sessions",
+      "date": "2026-12-10T21:20:46.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/delete-claude-tag-sessions",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Custom data retention now covers most Cowork scheduled task runs",
+      "link": "https://claude.com/changelog/retention-covers-scheduled-task-runs",
+      "date": "2026-12-10T21:20:28.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/retention-covers-scheduled-task-runs",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "People you share Claude Docs with can now export them",
+      "link": "https://claude.com/changelog/docs-export-any-access",
+      "date": "2026-12-10T21:20:18.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/docs-export-any-access",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Claude Duet is out of research preview",
+      "link": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "date": "2026-12-10T18:47:29.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Accept artifact invites with your existing Claude account",
+      "link": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+      "date": "2026-12-10T18:41:50.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Claude Mythos 5.2 is now available in AWS GovCloud (US)",
+      "link": "https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud",
+      "date": "2026-12-10T17:25:42.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud",
+      "source": "Claude",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS helps agents do more with your data",
+      "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "date": "2026-12-02T16:31:02.000Z",
+      "summary": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.",
+      "id": "5d56ebb9b037b02c7283390bffa0d3adda984f96",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS builds for more ambitious agents",
+      "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "date": "2026-12-01T17:52:24.000Z",
+      "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
+      "id": "6ddbba8d80cf5717e08c98c0a5c1063fa7122015",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS is making a higher standard of security possible",
+      "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+      "date": "2026-12-01T16:32:44.000Z",
+      "summary": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
+      "id": "e087561219f1e2654bc09dda850bd02364b0229a",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS builds new paths from idea to app for developers",
+      "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "date": "2026-12-01T03:30:48.000Z",
+      "summary": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
+      "id": "c5d073b17a7b1633bbb00f7fcc63b00114dcd21c",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
+      "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/",
+      "date": "2026-11-24T15:39:59.000Z",
+      "summary": "Some limits shape architecture more than any feature does. AWS Lambda launched in 2014 with a 60-second timeout, moved to 5 minutes in 2015 and to 15 minutes in 2018, and then stayed there for eight years. Last week the limit doubled, and in the same week Lambda learned to run…",
+      "id": "c2ba2dc45c5f6d0f3d50ffb444e6dae226deff4f",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
+      "link": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/",
+      "date": "2026-11-18T19:39:07.000Z",
+      "summary": "AWS Lambda now supports GPU instances (G-series) for Event Functions running on Lambda Managed Instances, enabling serverless GPU workloads like machine learning inference, media processing, and rendering. Lambda handles all infrastructure tasks, including instance lifecycle,…",
+      "id": "30ec3c38ceea489c2a4f7184696062c55b87e28d",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Four Continents, Four New AWS Heroes: Closing Out 2026",
+      "link": "https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026/",
+      "date": "2026-11-17T17:06:43.000Z",
+      "summary": "As AWS re:Invent is around the corner, we’re proud to recognize a new group of AWS Heroes. Every Hero finds their own way to give back, whether through sharing what they know, bringing people together, or building tools that help others succeed. What they have in common is a…",
+      "id": "8792b36d1af1b35d715874ec8395260652442a9e",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)",
+      "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026/",
+      "date": "2026-11-16T17:55:46.000Z",
+      "summary": "A second delivery of the same message can reveal more about an application than its happy-path demo. I like tools that make those cases easier to investigate while a change is still small. Last week’s launch of AWS Emulator brings part of that work onto your own machine:…",
+      "id": "c84e831e813aae9c114a1c7179100aac35ea0ad7",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Test your applications against AWS locally with AWS Emulator",
+      "link": "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/",
+      "date": "2026-11-11T19:00:44.000Z",
+      "summary": "AWS Emulator is a free, open-source local emulator in Rust that lets developers test applications against nearly every AWS service on their own machine using the same CLI and SDK commands, with fidelity measured against real AWS behavior.",
+      "id": "c0bd049236369d601a6a4b54035a912339948df0",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)",
+      "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/",
+      "date": "2026-11-09T17:55:26.000Z",
+      "summary": "Most of the cost of adopting something new isn’t the new thing, it’s the move. Moving a Hive table to Apache Iceberg has typically meant weeks of engineering work. Last week, Amazon S3 Tables turned that into three steps: start, sync as often as you need, complete. The source…",
+      "id": "92fb165d30993e71e0cdd70801398f45f9518c7d",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Amazon S3 Tables now offer managed migration of Apache Hive tables to Apache Iceberg",
+      "link": "https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-offer-managed-migration-of-apache-hive-tables-to-apache-iceberg/",
+      "date": "2026-11-04T23:34:52.000Z",
+      "summary": "You can now migrate existing Apache Hive datasets in Amazon S3 to fully managed Apache Iceberg tables in Amazon S3 Tables, with no pipelines to build or compute to provision, while production workloads keep running.",
+      "id": "7d30dbf9b73fcfe8e471c3e83d1f2ee69b4b3343",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
+      "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/",
+      "date": "2026-11-02T16:45:48.000Z",
+      "summary": "The agentic launches that stayed with me last week had nothing to do with how capable a model is. They were about reach. AWS Step Functions, which already orchestrates over 220 AWS services, can now be handed to an agent as a tool, so workflows teams already trust became…",
+      "id": "a75ee10f33f51c28e1b3189dc509cb78f1c8eaa7",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS Weekly Roundup: Amazon Polly Generative engine, TorchNeuron for Trainium, and more (October 26, 2026)",
+      "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-polly-generative-engine-torchneuron-for-trainium-and-more-october-26-2026/",
+      "date": "2026-10-26T15:02:24.000Z",
+      "summary": "A few weeks ago I presented to a small group of commercial and technology leaders from Brazilian agribusiness at the AWS office in São Paulo. My talk ran through where generative AI fits across the different stages of an agribusiness operation, and the point I kept returning to…",
+      "id": "da6ca251ec6556de7daf75747bcf2af4e10a86a5",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS Continuum for code vulnerabilities is now generally available",
+      "link": "https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available/",
+      "date": "2026-10-22T20:33:10.000Z",
+      "summary": "AWS Continuum for code vulnerabilities is a new security service that uses AI to automatically find, validate, and prioritize code vulnerabilities in your environment, then delivers ready-to-review fixes as pull requests replacing what previously took hours of manual…",
+      "id": "7ce6bf5eb7b5d26b8ad5cb6ced771ac43468759d",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Introducing Amazon ECS Gateway: A fully-managed ingress solution for ECS services",
+      "link": "https://aws.amazon.com/blogs/aws/introducing-amazon-ecs-gateway-a-fully-managed-ingress-solution-for-ecs-services/",
+      "date": "2026-10-20T17:03:38.000Z",
+      "summary": "Try Amazon ECS Gateway, a new account-level resource that simplifies ingress networking for containerized workloads by dynamically provisioning and managing the necessary infrastructure on your behalf, with all resources created directly in your account.",
+      "id": "b26c8ec6bfaf7141b02ddd51b0832cb797e2fa86",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS Weekly Roundup: AWS Lambda Web Functions, Amazon S3 on the Vercel Marketplace, and more (October 19, 2026)",
+      "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-lambda-web-functions-amazon-s3-on-the-vercel-marketplace-and-more-october-19-2026/",
+      "date": "2026-10-19T15:34:59.000Z",
+      "summary": "Nothing last week added a new kind of compute. What it did instead was shorten the distance between the code you already have and that code being live. AWS Lambda learned to run a plain HTTP server with no adapter in front of it, and Amazon S3 became something you can provision…",
+      "id": "cd5eb4df7600955259cf3d08d3dc859f994f08c5",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Amazon S3 is now available on the Vercel Marketplace and v0 by Vercel",
+      "link": "https://aws.amazon.com/blogs/aws/amazon-s3-vercel-marketplace-v0/",
+      "date": "2026-10-14T19:30:48.000Z",
+      "summary": "Amazon Simple Storage Service (Amazon S3), including Amazon S3 Tables and Amazon S3 Vectors, is natively available on the Vercel Marketplace and v0 by Vercel.",
+      "id": "dde1e88f3c93eabd2dbb3913d365d085496d24b2",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "AWS Weekly Roundup: Prime Day 2026 by the numbers, Claude Haiku 5.5, Amazon Nova 2.5 Sonic, and more (October 13, 2026)",
+      "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-prime-day-2026-by-the-numbers-claude-haiku-5-5-amazon-nova-2-5-sonic-and-more-october-13-2026/",
+      "date": "2026-10-13T15:59:06.000Z",
+      "summary": "Some numbers are hard to picture until you sit with them for a moment. Last week we published the Prime Day 2026 metrics, and the one that stuck with me is 2.3 quadrillion: the daily requests Amazon ElastiCache peaked at during the event. Prime Day ran back in June, so this post…",
+      "id": "7d8a98739984e60ca9480501cf2c370433bebfb8",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Announcing AWS Lambda Web Functions",
+      "link": "https://aws.amazon.com/blogs/aws/announcing-aws-lambda-web-functions-for-fast-consistent-web-app-performance-anywhere/",
+      "date": "2026-10-12T22:34:47.000Z",
+      "summary": "AWS Lambda Web Functions is a serverless compute primitive that runs your HTTP framework natively, delivering fast, consistent responses through multi-concurrent execution and automated global distribution.",
+      "id": "4158873d220345e053e781fb51ca252fff001d13",
+      "source": "AWS News Blog",
+      "firstSeen": "2026-12-18T08:53:34.381Z"
+    }
+  ]
+}
