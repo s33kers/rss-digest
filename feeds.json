@@ -1,0 +1,4 @@
+[
+  { "name": "AWS News Blog", "url": "https://feeds.feedburner.com/AmazonWebServicesBlog" },
+  { "name": "Claude", "url": "https://claude.com/changelog/rss.xml" }
+]

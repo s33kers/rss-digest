@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title type="text">Example releases</title>
+  <link href="https://example.org/releases" rel="alternate"/>
+  <updated>2026-12-17T10:00:00Z</updated>
+  <entry>
+    <id>tag:example.org,2026:v3.1.0</id>
+    <title type="html">v3.1.0 &lt;small&gt;stable&lt;/small&gt;</title>
+    <link rel="self" href="https://example.org/api/v3.1.0"/>
+    <link rel="alternate" type="text/html" href="https://example.org/releases/v3.1.0"/>
+    <updated>2026-12-17T10:00:00Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;New flag&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:example.org,2026:v3.0.0</id>
+    <title>v3.0.0</title>
+    <link href="https://example.org/releases/v3.0.0"/>
+    <published>2026-12-01T08:30:00+01:00</published>
+    <updated>2026-12-02T08:30:00Z</updated>
+    <summary>Major release</summary>
+  </entry>
+</feed>

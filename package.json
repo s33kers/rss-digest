@@ -1,0 +1,11 @@
+{
+  "name": "rss-digest",
+  "private": true,
+  "type": "module",
+  "description": "Personal RSS aggregator: fetches feeds, merges them, renders one page sorted by date.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node --test"
+  }
+}
