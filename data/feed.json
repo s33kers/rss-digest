@@ -1,6 +1,114 @@
 {
   "items": [
     {
+      "title": "The self-hosted Agent Proxy for Claude Code is now available in beta",
+      "link": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+      "date": "2026-12-18T21:13:12.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Saved logins for Claude's browser tasks",
+      "link": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "date": "2026-12-18T20:51:21.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Give Claude tasks in voice mode",
+      "link": "https://claude.com/changelog/request-work-in-voice-mode",
+      "date": "2026-12-18T18:59:17.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/request-work-in-voice-mode",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Auto mode changes on February 16, 2027",
+      "link": "https://claude.com/changelog/auto-mode-changes-february-16",
+      "date": "2026-12-18T18:54:06.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/auto-mode-changes-february-16",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Web search turns on by default",
+      "link": "https://claude.com/changelog/web-search-on-by-default",
+      "date": "2026-12-18T17:58:56.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/web-search-on-by-default",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Usage and estimated spend views are now available in Claude for Government",
+      "link": "https://claude.com/changelog/government-usage-and-spend-views",
+      "date": "2026-12-18T17:58:44.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/government-usage-and-spend-views",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Your library is now available",
+      "link": "https://claude.com/changelog/your-library",
+      "date": "2026-12-18T17:44:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/your-library",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Have Claude find verification codes on Team plans",
+      "link": "https://claude.com/changelog/claude-finds-verification-codes",
+      "date": "2026-12-18T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-finds-verification-codes",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Project tags is now generally available",
+      "link": "https://claude.com/changelog/project-tags-is-now-generally-available",
+      "date": "2026-12-18T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/project-tags-is-now-generally-available",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "You can now enter PINs and API keys in a secure form",
+      "link": "https://claude.com/changelog/secure-form-pins-and-api-keys",
+      "date": "2026-12-18T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/secure-form-pins-and-api-keys",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Claude Data certified queries and live sharing now generally available",
+      "link": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
+      "date": "2026-12-17T20:29:59.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Claude Whiteboards is now generally available",
+      "link": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+      "date": "2026-12-17T20:29:46.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
       "title": "Smart Reports MCP is now available in beta",
       "link": "https://claude.com/changelog/smart-reports-mcp",
       "date": "2026-12-17T20:15:54.000Z",
@@ -28,6 +136,24 @@
       "firstSeen": "2026-12-18T08:53:34.381Z"
     },
     {
+      "title": "More voice and dictation languages",
+      "link": "https://claude.com/changelog/more-voice-and-dictation-languages",
+      "date": "2026-12-17T18:40:01.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/more-voice-and-dictation-languages",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Claude can now translate conversations out loud",
+      "link": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+      "date": "2026-12-17T18:11:10.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
       "title": "Dictate with quick write",
       "link": "https://claude.com/changelog/dictate-with-quick-write",
       "date": "2026-12-17T14:45:45.000Z",
@@ -35,6 +161,24 @@
       "id": "https://claude.com/changelog/dictate-with-quick-write",
       "source": "Claude",
       "firstSeen": "2026-12-18T08:53:34.381Z"
+    },
+    {
+      "title": "Claude Sheets is now generally available",
+      "link": "https://claude.com/changelog/claude-sheets-is-generally-available",
+      "date": "2026-12-17T13:56:24.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-sheets-is-generally-available",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Claude Motion is now generally available",
+      "link": "https://claude.com/changelog/claude-motion-is-now-generally-available",
+      "date": "2026-12-17T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-motion-is-now-generally-available",
+      "source": "Claude",
+      "firstSeen": "2026-12-19T10:49:47.824Z"
     },
     {
       "title": "Sign in to plugins with your Claude account",
