@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "title": "Skills from MCP servers are now generally available",
+      "link": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+      "date": "2026-12-19T16:09:41.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+      "source": "Claude",
+      "firstSeen": "2026-12-20T10:53:16.131Z"
+    },
+    {
+      "title": "Privacy mode for Personal Finance is now available",
+      "link": "https://claude.com/changelog/personal-finance-privacy-mode",
+      "date": "2026-12-19T05:19:40.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/personal-finance-privacy-mode",
+      "source": "Claude",
+      "firstSeen": "2026-12-20T10:53:16.131Z"
+    },
+    {
       "title": "The self-hosted Agent Proxy for Claude Code is now available in beta",
       "link": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
       "date": "2026-12-18T21:13:12.000Z",
@@ -64,6 +82,15 @@
       "firstSeen": "2026-12-19T10:49:47.824Z"
     },
     {
+      "title": "Claude can now see images returned through the MCP connector",
+      "link": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+      "date": "2026-12-18T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+      "source": "Claude",
+      "firstSeen": "2026-12-20T10:53:16.131Z"
+    },
+    {
       "title": "Have Claude find verification codes on Team plans",
       "link": "https://claude.com/changelog/claude-finds-verification-codes",
       "date": "2026-12-18T12:00:00.000Z",
@@ -80,6 +107,15 @@
       "id": "https://claude.com/changelog/project-tags-is-now-generally-available",
       "source": "Claude",
       "firstSeen": "2026-12-19T10:49:47.824Z"
+    },
+    {
+      "title": "Transfer files with connectors",
+      "link": "https://claude.com/changelog/files-now-work-with-connectors",
+      "date": "2026-12-18T12:00:00.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/files-now-work-with-connectors",
+      "source": "Claude",
+      "firstSeen": "2026-12-20T10:53:16.131Z"
     },
     {
       "title": "You can now enter PINs and API keys in a secure form",
