@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "title": "Also shipped this week: December 14–18",
+      "link": "https://claude.com/changelog/also-shipped-december-14-2026",
+      "date": "2026-12-20T04:24:42.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/also-shipped-december-14-2026",
+      "source": "Claude",
+      "firstSeen": "2026-12-21T13:05:30.709Z"
+    },
+    {
       "title": "Skills from MCP servers are now generally available",
       "link": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
       "date": "2026-12-19T16:09:41.000Z",
