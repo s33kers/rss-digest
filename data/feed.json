@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "title": "You can now choose a model and effort level in Claude Duet",
+      "link": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+      "date": "2026-12-21T21:46:37.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+      "source": "Claude",
+      "firstSeen": "2026-12-22T12:44:55.892Z"
+    },
+    {
+      "title": "Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6",
+      "link": "https://claude.com/changelog/better-time-estimates",
+      "date": "2026-12-21T20:54:13.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/better-time-estimates",
+      "source": "Claude",
+      "firstSeen": "2026-12-22T12:44:55.892Z"
+    },
+    {
+      "title": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
+      "link": "https://claude.com/changelog/structured-outputs-v2",
+      "date": "2026-12-21T20:25:48.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/structured-outputs-v2",
+      "source": "Claude",
+      "firstSeen": "2026-12-22T12:44:55.892Z"
+    },
+    {
+      "title": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6",
+      "link": "https://claude.com/changelog/thinking-summaries-no-longer-stream",
+      "date": "2026-12-21T20:20:46.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/thinking-summaries-no-longer-stream",
+      "source": "Claude",
+      "firstSeen": "2026-12-22T12:44:55.892Z"
+    },
+    {
+      "title": "Thinking is always on in Claude Sonnet 5.6",
+      "link": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on",
+      "date": "2026-12-21T20:20:38.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on",
+      "source": "Claude",
+      "firstSeen": "2026-12-22T12:44:55.892Z"
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "date": "2026-12-21T20:20:30.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "Claude",
+      "firstSeen": "2026-12-22T12:44:55.892Z"
+    },
+    {
       "title": "Introducing Claude 3D Builds, now in beta",
       "link": "https://claude.com/changelog/design-3d-parts-in-claude",
       "date": "2026-12-21T18:29:11.000Z",
