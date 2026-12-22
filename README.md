@@ -3,7 +3,7 @@
 A personal RSS/Atom aggregator. It shows every configured feed in one list, newest first.
 
 - **No dependencies.** Plain Node, with a small hand-written RSS/Atom parser.
-- **No server.** A daily GitHub Action fetches the feeds and publishes a static page to GitHub Pages.
+- **No server.** An hourly GitHub Action fetches the feeds and publishes a static page to GitHub Pages.
 - **Costs nothing** in a public repo.
 
 ## Add or remove feeds
@@ -31,7 +31,7 @@ The page groups items by day. You can filter by source, and items published sinc
 - **Settings → Pages → Build and deployment → Source:** choose **GitHub Actions**.
 - After the first push, the workflow runs. To run it again, go to the **Actions** tab, open **Build digest** and click **Run workflow**.
 
-GitHub turns off scheduled workflows after 60 days with no repository activity. The daily data commit normally prevents that. If it ever happens, GitHub emails you and you can turn the workflow back on from the Actions tab.
+GitHub turns off scheduled workflows after 60 days with no repository activity. The data commit made whenever news changes normally prevents that. If it ever happens, GitHub emails you and you can turn the workflow back on from the Actions tab.
 
 ## Local use
 
