@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "title": "The experimental advisor in Claude Code turns off in January",
+      "link": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+      "date": "2026-12-22T17:09:39.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+      "source": "Claude",
+      "firstSeen": "2026-12-23T07:14:00.867Z"
+    },
+    {
+      "title": "Console API keys can now only view and test telemetry destinations",
+      "link": "https://claude.com/changelog/api-keys-view-telemetry-destinations",
+      "date": "2026-12-22T16:35:11.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/api-keys-view-telemetry-destinations",
+      "source": "Claude",
+      "firstSeen": "2026-12-23T07:14:00.867Z"
+    },
+    {
+      "title": "Projects can now message each other",
+      "link": "https://claude.com/changelog/projects-can-message-each-other",
+      "date": "2026-12-22T14:30:48.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/projects-can-message-each-other",
+      "source": "Claude",
+      "firstSeen": "2026-12-23T07:14:00.867Z"
+    },
+    {
       "title": "You can now choose a model and effort level in Claude Duet",
       "link": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
       "date": "2026-12-21T21:46:37.000Z",
@@ -17,6 +44,15 @@
       "id": "https://claude.com/changelog/better-time-estimates",
       "source": "Claude",
       "firstSeen": "2026-12-22T12:44:55.892Z"
+    },
+    {
+      "title": "Tune code review with /eval-builder",
+      "link": "https://claude.com/changelog/eval-builder-for-code-review-beta",
+      "date": "2026-12-21T20:38:38.000Z",
+      "summary": "",
+      "id": "https://claude.com/changelog/eval-builder-for-code-review-beta",
+      "source": "Claude",
+      "firstSeen": "2026-12-23T07:14:00.867Z"
     },
     {
       "title": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
